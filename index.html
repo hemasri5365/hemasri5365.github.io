@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Hemasri S, Prompt Engineer and Computer Science with AI student.">
+  <title>Hemasri S | Prompt Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Sora:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="nav">
+    <a href="#home" class="logo">Hemasri S</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">Menu</button>
+    <nav id="navLinks">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <p class="hello">Hi, I'm</p>
+        <h1>Hemasri S</h1>
+        <p class="role">Prompt Engineer</p>
+        <p class="intro">I study Computer Science with AI and write prompts that help AI tools give clear, useful answers.</p>
+        <div class="actions">
+          <a href="#projects" class="btn primary">View my projects</a>
+          <a href="#contact" class="btn ghost">Contact me</a>
+        </div>
+      </div>
+
+      <div class="prompt-card" aria-hidden="true">
+        <div class="bar"><span></span><span></span><span></span></div>
+        <p class="label">Prompt</p>
+        <p class="typed" id="typed"></p>
+        <p class="label reply-label">AI reply</p>
+        <p class="reply">A clear, specific answer, because the prompt was clear and specific.</p>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <h2>About me</h2>
+      <p class="lead">I'm a BSc Computer Science with Artificial Intelligence student from Namakkal. I enjoy turning ideas into working projects, from face recognition to web apps, and I am learning how to get the best results from generative AI through careful prompt writing.</p>
+      <ul class="facts">
+        <li><strong>Location</strong> Namakkal, Tamil Nadu</li>
+        <li><strong>Languages</strong> English, Tamil, Hindi</li>
+        <li><strong>Focus</strong> Prompt engineering, AI, Python</li>
+      </ul>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <h2>Skills</h2>
+      <div class="skill-grid">
+        <div class="skill-box pink">
+          <h3>Programming</h3>
+          <ul class="chips"><li>C</li><li>Java</li><li>Python</li></ul>
+        </div>
+        <div class="skill-box cyan">
+          <h3>Tools</h3>
+          <ul class="chips"><li>Power BI</li><li>Power Apps</li><li>Visual Studio</li></ul>
+        </div>
+        <div class="skill-box violet">
+          <h3>AI</h3>
+          <ul class="chips"><li>Prompt Engineering</li><li>Generative AI</li><li>Face Recognition</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+      <div class="project-list">
+        <article class="project pink">
+          <h3>AI Smart Attendance System</h3>
+          <p>An AI-based system that recognises students by their faces and records attendance automatically. It cuts manual work and makes attendance faster and more accurate.</p>
+          <ul class="chips"><li>Python</li><li>OpenCV</li><li>Face Recognition</li><li>MySQL</li></ul>
+        </article>
+        <article class="project cyan">
+          <h3>Online Food Ordering System</h3>
+          <p>A web app where users browse food items, add them to a cart and place orders online. It gives customers an easy interface and helps manage orders efficiently.</p>
+          <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>React</li><li>MySQL</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section">
+      <h2>Experience</h2>
+      <div class="entry">
+        <h3>Intern, ELGI Dojo Innovation</h3>
+        <p class="meta">3 months</p>
+        <p>Gained hands-on industry experience and applied my technical skills in a real working environment.</p>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section">
+      <h2>Education</h2>
+      <div class="entry">
+        <h3>BSc Computer Science with Artificial Intelligence</h3>
+        <p class="meta">PSGR Krishnammal College for Women, Bharathiar University, 2025 to 2028</p>
+        <p>CGPA: 8.5</p>
+      </div>
+
+      <h3 class="sub">Certifications</h3>
+      <ul class="chips big">
+        <li>Principles of AI</li>
+        <li>Python</li>
+        <li>C</li>
+        <li>Generative AI</li>
+      </ul>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <h2>Let's work together</h2>
+      <p class="lead">Have a project, an internship or a question? Send me a message.</p>
+      <div class="actions">
+        <a href="mailto:hemasri5365@gmail.com" class="btn primary">Email me</a>
+        <a href="tel:+919345751301" class="btn ghost">Call 9345751301</a>
+      </div>
+      <p class="small">hemasri5365@gmail.com</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Hemasri S. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
